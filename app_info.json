@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "providerIntro": "These links open the insurance and doctor search sites. The app does not store anything you type.",
+  "providerDisclaimer": "Double check everything with your insurance company. These things change all the time and we have no way to keep up with all of it. This is just a guide to get you started, so verify with your insurance company directly.",
+  "providerLinks": [
+    {"label": "Medicare Care Compare", "url": "https://www.medicare.gov/care-compare/"},
+    {"label": "HealthCare.gov", "url": "https://www.healthcare.gov/"},
+    {"label": "Medicaid", "url": "https://www.medicaid.gov/"},
+    {"label": "UnitedHealthcare Find a Doctor", "url": "https://www.uhc.com/"},
+    {"label": "Aetna Find a Doctor", "url": "https://www.aetna.com/"},
+    {"label": "Cigna Find a Doctor", "url": "https://www.cigna.com/"},
+    {"label": "Humana Find a Doctor", "url": "https://www.humana.com/"},
+    {"label": "SelectHealth Find a Doctor", "url": "https://selecthealth.org/"}
+  ]
+}
